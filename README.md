@@ -1,0 +1,1 @@
+Doing a statistical analysis project for fun. Everything is in the notebooks
